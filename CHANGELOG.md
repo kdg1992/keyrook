@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/kdg1992/keyrook/compare/v1.5.0...v1.5.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump gradle-wrapper from 9.9.1 to 9.9.2 in the gradle-minor-patch group ([#101](https://github.com/kdg1992/keyrook/issues/101)) ([a2327d0](https://github.com/kdg1992/keyrook/commit/a2327d0524fa94b5db781442a4abc8a8b4cfbacf))
+
 ## [1.5.0](https://github.com/kdg1992/keyrook/compare/v1.4.0...v1.5.0) (2026-11-22)
 
 
