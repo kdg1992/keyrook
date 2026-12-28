@@ -1,6 +1,6 @@
 # Native sources and review: Windows x64
 
-REVIEW PENDING: to be confirmed by the Keyrook copyright holder for release packaging
+Reviewed on 2026-12-28 by the Keyrook copyright holder for release packaging
 with Eclipse Temurin `25.0.5+8-LTS`, Compose Multiplatform 1.12.2 and
 Gradle 9.9.3. The evidence comes from the
 [CI collection run](https://github.com/kdg1992/keyrook/actions/runs/52356295106)
