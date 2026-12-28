@@ -16,6 +16,9 @@ records the same inventories packaged with the October 2026 JDK security update.
 [CI evidence from 2026-11-22](ci-2026-11-22/README.md) records the runtime
 inventories after the Bouncy Castle 1.87, Apache MINA SSHD 2.20.1 and
 kotlinx.serialization 1.13.0 update; the JDK and its legal files are unchanged.
+[CI evidence from 2026-12-28](ci-2026-12-28/README.md) records the runtime
+inventories after the Apache MINA SSHD 2.21.0 update; the JDK and its legal
+files are unchanged.
 
 ## Skiko 0.150.2
 
