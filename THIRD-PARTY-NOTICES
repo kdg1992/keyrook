@@ -10,7 +10,7 @@ Incorporated.
 
 Runtime dependencies
 --------------------
-Kotlin standard library 2.5.0 — Apache-2.0
+Kotlin standard library 2.4.21 — Apache-2.0
   Copyright JetBrains s.r.o. and Kotlin contributors.
   https://github.com/JetBrains/kotlin
 kotlinx.serialization JSON and Core 1.13.0 — Apache-2.0
@@ -40,7 +40,7 @@ Build and test tools (not application runtime dependencies)
 ---------------------------------------------------------
 Gradle and its generated wrapper 9.7.1 — Apache-2.0
   https://github.com/gradle/gradle
-Kotlin compiler/plugins/build tools 2.5.0 — Apache-2.0
+Kotlin compiler/plugins/build tools 2.4.21 — Apache-2.0
 Kotlin reflect 1.6.10 (compiler) / 2.2.21 (tests) — Apache-2.0
 kotlinx.coroutines 1.8.0 (compiler) / 1.10.2 (tests) — Apache-2.0
   https://github.com/Kotlin/kotlinx.coroutines

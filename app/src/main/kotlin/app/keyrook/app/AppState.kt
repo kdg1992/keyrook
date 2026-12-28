@@ -63,7 +63,7 @@ internal class AppState {
         recent = RecentEntries()
         breaches.clear()
         vault?.close(); vault = null
-        val _ = runCatching { SecretClipboard.clear() }
+        runCatching { SecretClipboard.clear() }
         busy = true
         message = UiText.text("shell.locked")
         notice = ""
@@ -123,7 +123,7 @@ internal class AppState {
         controller.sessionEpoch.invalidate()
         breaches.clear()
         dialogs.close()
-        val _ = runCatching { SecretClipboard.clear() }
+        runCatching { SecretClipboard.clear() }
         vault?.close()
         worker.execute { controller.close() }
         worker.shutdown()

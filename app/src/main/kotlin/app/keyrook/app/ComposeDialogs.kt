@@ -66,7 +66,7 @@ private fun DialogBody(modifier: Modifier = Modifier, content: @Composable Colum
 private fun FocusedButton(label: String, onClick: () -> Unit) {
     val focus = remember { FocusRequester() }
     Button(onClick = onClick, modifier = Modifier.focusRequester(focus)) { Text(label) }
-    LaunchedEffect(Unit) { val _ = runCatching { focus.requestFocus() } }
+    LaunchedEffect(Unit) { runCatching { focus.requestFocus() } }
 }
 
 @Composable
@@ -96,7 +96,7 @@ private fun ConfirmDialog(request: ConfirmRequest, onAnswer: (Boolean?) -> Unit)
             TextButton(onClick = { onAnswer(false) }, modifier = Modifier.focusRequester(noFocus)) {
                 Text(UiText.text("common.no"))
             }
-            LaunchedEffect(Unit) { val _ = runCatching { noFocus.requestFocus() } }
+            LaunchedEffect(Unit) { runCatching { noFocus.requestFocus() } }
         }) { DialogBody { Text(request.text) } }
 }
 
@@ -134,7 +134,7 @@ private fun FieldsDialog(request: FieldsRequest, onAnswer: (List<String>?) -> Un
                         .then(if (index == 0) Modifier.focusRequester(focus) else Modifier))
             }
             request.footer.forEach { Text(it, style = MaterialTheme.typography.caption) }
-            LaunchedEffect(Unit) { val _ = runCatching { focus.requestFocus() } }
+            LaunchedEffect(Unit) { runCatching { focus.requestFocus() } }
         }
     }
 }
@@ -179,7 +179,7 @@ private fun CredentialDialog(request: CredentialRequest, onAnswer: (CredentialIn
                 singleLine = true, modifier = Modifier.fillMaxWidth().submitOnEnter { submit() })
             if (request.replacing) Text(UiText.text("credentials.replaceKeyHelp"), style = MaterialTheme.typography.caption)
             TextButton(onClick = { chooseKeyFile()?.let { key = it.toString() } }) { Text(UiText.text("credentials.selectKey")) }
-            LaunchedEffect(Unit) { val _ = runCatching { focus.requestFocus() } }
+            LaunchedEffect(Unit) { runCatching { focus.requestFocus() } }
         }
     }
 }

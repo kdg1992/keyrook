@@ -200,7 +200,7 @@ internal class SettingsStore(private val directory: Path?) {
             (next to failureHandlers.toList()).also { failureHandlers.clear() }
         }
         lastWriteSucceeded = try { write(settings); true } catch (_: Exception) { false }
-        if (!lastWriteSucceeded) handlers.forEach { handler -> val _ = runCatching { handler() } }
+        if (!lastWriteSucceeded) handlers.forEach { runCatching { it() } }
     }
 
     private fun load(): AppSettings {

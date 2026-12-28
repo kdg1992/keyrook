@@ -103,7 +103,7 @@ internal fun SettingsDialog(preferences: AppSettings, onDismiss: () -> Unit, onC
                     SettingRow(UiText.text("shell.clipboardSeconds")) {
                         Choice(UiText.text("shell.clipboardSeconds"), preferences.clipboardSeconds.toString(), CLIPBOARD_SECOND_CHOICES.map { it.toString() to it.toString() }, nullable = false, showLabel = false) {
                             it?.toLong()?.let { value ->
-                                val _ = runCatching { SecretClipboard.configure(value) }
+                                runCatching { SecretClipboard.configure(value) }
                                 onChange { current -> current.copy(clipboardSeconds = value) }
                             }
                         }
