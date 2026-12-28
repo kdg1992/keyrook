@@ -1,0 +1,57 @@
+{
+  "status": "verified-evidence-not-redistribution-approval",
+  "runUrl": "https://github.com/kdg1992/keyrook/actions/runs/52356295106",
+  "commit": "776d14ef0d6bed0969969f0941808f49d61f39a2",
+  "applicationVersion": "1.5.1",
+  "composeVersion": "1.12.2",
+  "gradleVersion": "9.9.3",
+  "temurinEvidence": "../temurin-25.0.5+8/provenance.json",
+  "jdkNotices": "../ci-2026-09-23/jdk-notices/",
+  "platforms": [
+    {
+      "target": "windows-x64",
+      "runtimeArtifacts": 52,
+      "jdkVersion": "25.0.5+8-LTS",
+      "jdkLegalFiles": 253,
+      "jdkLegalSha256": "dd182ea73c5e9fc7228dd9f8e3e60389b330ecc2ec7a4d836461b9b81e5f81a8",
+      "jdkLegalManifestIdenticalTo": "../ci-2026-11-22/windows-x64/jdk-legal.sha256",
+      "artifactId": 18075303289,
+      "artifactSha256": "sha256:4c18b49db72e94d4c43645d420102eceeb59fc15fd376db1624d91dce265247f",
+      "files": {
+        "candidate.properties": "1e269d1d0caf59236340b07a3d88643e5994faf633e0bdca9195fe9615d2dc28",
+        "runtime-artifacts.tsv": "3408c87dec79e8bfa518852ec3bb8f587b41dcf4d497e1867ec544d2b88af1fa",
+        "jdk-legal.sha256": "dd182ea73c5e9fc7228dd9f8e3e60389b330ecc2ec7a4d836461b9b81e5f81a8"
+      }
+    },
+    {
+      "target": "linux-x64",
+      "runtimeArtifacts": 52,
+      "jdkVersion": "25.0.5+8-LTS",
+      "jdkLegalFiles": 254,
+      "jdkLegalSha256": "9eba21c82a3dc3e4cf47ff555e398221afd2721939d9dcfe5838a11679304a8b",
+      "jdkLegalManifestIdenticalTo": "../ci-2026-11-22/linux-x64/jdk-legal.sha256",
+      "artifactId": 18074144229,
+      "artifactSha256": "sha256:d8e07d2f1fbb0b46f9dc55ca28c88da2507f216a92f6fdd4429c0cdf7ebb7044",
+      "files": {
+        "candidate.properties": "bbcc92686bc3e6523ee3fab1717b9e785476cd92ebc50ae0e49b60d2eb113b34",
+        "runtime-artifacts.tsv": "08f3faaf8a8c7e019871354c272dc4e1bbfe98894f6d5f274d470135d9f17e07",
+        "jdk-legal.sha256": "9eba21c82a3dc3e4cf47ff555e398221afd2721939d9dcfe5838a11679304a8b"
+      }
+    },
+    {
+      "target": "macos-arm64",
+      "runtimeArtifacts": 52,
+      "jdkVersion": "25.0.5+8-LTS",
+      "jdkLegalFiles": 252,
+      "jdkLegalSha256": "9188e404dd6f50775105e9d84550915c189c3d4c3791de455de48765d4c50599",
+      "jdkLegalManifestIdenticalTo": "../ci-2026-11-22/macos-arm64/jdk-legal.sha256",
+      "artifactId": 18075313973,
+      "artifactSha256": "sha256:ca24e900ac779f45fcd41963467ea2dc5917cbbc07dd6cf8c8f7b980afb1f327",
+      "files": {
+        "candidate.properties": "560eda128a71b8dc0c04bd5b43f26a1d8d26c0014239ed42e902545ff37259b2",
+        "runtime-artifacts.tsv": "800f1208f64557c18a9616c0551259f5445e88125873107b23b3f20e4cbcc2ac",
+        "jdk-legal.sha256": "9188e404dd6f50775105e9d84550915c189c3d4c3791de455de48765d4c50599"
+      }
+    }
+  ]
+}
