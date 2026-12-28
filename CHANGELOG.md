@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.2](https://github.com/kdg1992/keyrook/compare/v1.5.1...v1.5.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** update Apache MINA SSHD to 2.21.0 and Gradle to 9.9.3 ([#108](https://github.com/kdg1992/keyrook/issues/108)) ([5cf60ed](https://github.com/kdg1992/keyrook/commit/5cf60ede3ca88e23297f6835c8650b49253de22a))
+
 ## [1.5.1](https://github.com/kdg1992/keyrook/compare/v1.5.0...v1.5.1) (2026-12-01)
 
 
