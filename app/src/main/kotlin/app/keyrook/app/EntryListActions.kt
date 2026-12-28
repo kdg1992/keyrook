@@ -143,14 +143,14 @@ internal fun ConfirmationDialog(title: String, body: String, confirmLabel: Strin
                 modifier = Modifier.focusRequester(confirmFocus).onFocusChanged { confirmFocused = it.isFocused },
                 colors = if (irreversible) ButtonDefaults.buttonColors(backgroundColor = MaterialTheme.colors.error,
                     contentColor = MaterialTheme.colors.onError) else ButtonDefaults.buttonColors()) { Text(confirmLabel) }
-            if (!irreversible) LaunchedEffect(Unit) { runCatching { confirmFocus.requestFocus() } }
+            if (!irreversible) LaunchedEffect(Unit) { val _ = runCatching { confirmFocus.requestFocus() } }
         },
         dismissButton = {
             TextButton(onClick = { latestDismiss() },
                 modifier = Modifier.focusRequester(cancelFocus).onFocusChanged { cancelFocused = it.isFocused }) {
                 Text(dismissLabel)
             }
-            if (irreversible) LaunchedEffect(Unit) { runCatching { cancelFocus.requestFocus() } }
+            if (irreversible) LaunchedEffect(Unit) { val _ = runCatching { cancelFocus.requestFocus() } }
         },
     )
 }

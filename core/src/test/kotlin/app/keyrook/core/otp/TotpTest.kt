@@ -190,7 +190,7 @@ class TotpTest {
         assertEquals(base32(sha1Key), String(chars), "caller input untouched")
         assertEquals("287082", result.code.useChars(::String))
         result.close()
-        assertThrows(IllegalStateException::class.java) { result.code.useChars { it.size } }
+        assertThrows(IllegalStateException::class.java) { val _ = result.code.useChars { it.size } }
 
         Secret(chars).use { secret ->
             Totp.code(secret, Instant.ofEpochSecond(59)).close()

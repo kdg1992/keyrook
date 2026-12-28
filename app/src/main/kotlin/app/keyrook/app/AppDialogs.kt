@@ -51,7 +51,7 @@ internal fun AppDialogs(state: AppState, warnings: List<EntryHealth>?, breached:
         },
         confirmButton = { TextButton(onClick = { about = false }) { Text(UiText.text("shell.close")) } },
         dismissButton = { TextButton(onClick = {
-            runCatching { Desktop.getDesktop().browse(URI("https://github.com/kdg1992/keyrook")) }
+            val _ = runCatching { Desktop.getDesktop().browse(URI("https://github.com/kdg1992/keyrook")) }
         }) { Text(UiText.text("shell.source")) } })
     DialogHostView(dialogs)
     if (confirmClose) ConfirmationDialog(UiText.text("shell.closeBusyTitle"), UiText.text("shell.closeBusyBody"),

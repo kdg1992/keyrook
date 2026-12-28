@@ -142,7 +142,7 @@ private fun VaultList(vault: Vault, controller: VaultController, busy: Boolean, 
     }
     // The list takes the focus when shown and again after its dialogs close, so arrow keys work immediately.
     val listIdle = confirmation == null && !help && bulkTag == null && !bulkAssign && !choosingTemplate
-    LaunchedEffect(listIdle) { if (listIdle) runCatching { listFocus.requestFocus() } }
+    LaunchedEffect(listIdle) { if (listIdle) { val _ = runCatching { listFocus.requestFocus() } } }
     val today by rememberToday()
     val entries = remember(activeFilters, snapshot, matches, today, recent) {
         activeFilters.select(vault, matches.orEmpty(), today, recent, ranked = search.isNotBlank())
@@ -321,7 +321,7 @@ private fun VaultList(vault: Vault, controller: VaultController, busy: Boolean, 
             }
             EntryCardView(entry, info, isSelected = entry.id == selection.selectedId, listFocused = listFocused,
                 trash = trash, busy = busy,
-                onClick = { onSelection(selection.select(entry.id)); runCatching { listFocus.requestFocus() } },
+                onClick = { onSelection(selection.select(entry.id)); val _ = runCatching { listFocus.requestFocus() } },
                 onFocusInside = { onSelection(selection.select(entry.id)) },
                 onQuick = { kind -> quickAction(entry, kind) }, onCommand = { commandAction(entry) },
                 onEdit = { onEdit(entry) }, onDuplicate = { onDuplicate(entry) }, onRestore = { onRestore(entry.id) },

@@ -26,7 +26,7 @@ internal fun Modifier.submitOnEnter(submit: () -> Unit): Modifier = onPreviewKey
 @Composable
 internal fun rememberInitialFocus(): FocusRequester {
     val focus = remember { FocusRequester() }
-    LaunchedEffect(focus) { runCatching { focus.requestFocus() } }
+    LaunchedEffect(focus) { val _ = runCatching { focus.requestFocus() } }
     return focus
 }
 
